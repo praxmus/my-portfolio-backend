@@ -7,7 +7,7 @@ import java.util.Optional;
 
 public interface IPersonalInfoRepository {
     PersonalInfo save(PersonalInfo personalInfo);
-    Optional<PersonalInfo> findById(int id);
+    Optional<PersonalInfo> findById(Long id);
     List<PersonalInfo> findAll();
-    void deleteById(int id);
+    void deleteById(Long id);
 }
